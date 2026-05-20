@@ -1,0 +1,26 @@
+/* Custom SIAS Styles */
+
+.stButton>button {
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.stMetric {
+    background-color: #f0f2f6;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+[data-theme="dark"] .stMetric {
+    background-color: #262730;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+}
+
+div[data-testid="stSidebarNav"] {
+    background-color: #f8f9fa;
+}
+
+[data-theme="dark"] div[data-testid="stSidebarNav"] {
+    background-color: #1e1e24;
+}
